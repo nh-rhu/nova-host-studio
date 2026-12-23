@@ -1,4 +1,4 @@
-Nova Host Studio
+navihost
 
 A website builder with a Rust backend and a drag-and-drop visual editor. Build pages, publish them, connect your own domain, and generate layouts with AI.
 
